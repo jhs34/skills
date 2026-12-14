@@ -1,4 +1,7 @@
 # Default Toolbox
+
+Preferred defaults to pick from as needed for the task.
+
 - **Language:** TypeScript
 - **Framework:** Next.js, Vite (React)
 - **Package Manager:** npm
